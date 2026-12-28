@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phone Backup – back up apps, contacts and SMS on Android, by Prince Soni</title>
+<meta name="description" content="Phone Backup: back up and restore your apps, contacts and text messages. Nothing is uploaded.">
+<link rel="icon" href="icon.png">
+<style>
+  body { font-family: -apple-system, Roboto, "Segoe UI", sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #212121; }
+  nav { font-size: .9rem; margin-bottom: 1.2rem; }
+  header { display: flex; gap: 1rem; align-items: center; }
+  header img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+  h1 { font-size: 1.9rem; margin: 0; } h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #e0e0e0; padding-bottom: .25rem; }
+  h3 { font-size: 1.02rem; margin: 1.2rem 0 .3rem; }
+  .tagline { margin: .2rem 0; font-size: 1.05rem; } .meta { margin: 0; color: #555; font-size: .9rem; }
+  .box { background: #f3f7fd; border-left: 4px solid #1a73e8; padding: .7rem 1rem; margin: 1.2rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .93rem; }
+  th, td { text-align: left; vertical-align: top; border-bottom: 1px solid #e6e6e6; padding: .45rem .5rem; } th { background: #fafafa; }
+  code { font-size: .85em; word-break: break-all; }
+  footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; font-size: .9rem; color: #555; }
+</style>
+</head>
+<body>
+<nav><a href="https://prince93soni-eng.github.io/">All apps by Prince Soni</a> · <a href="https://prince93soni-eng.github.io/phonebackup/">Phone Backup privacy policy</a></nav>
+
+<header>
+  <img src="icon.png" alt="Phone Backup app icon">
+  <div>
+    <h1>Phone Backup</h1>
+    <p class="tagline">Back up and restore your apps, contacts and text messages. Nothing is uploaded.</p>
+    <p class="meta">Android app by Prince Soni · package <code>soni.prince.backup_phone</code> · free, no ads</p>
+  </div>
+</header>
+
+<div class="box">
+  <strong>Privacy policy:</strong> <a href="https://prince93soni-eng.github.io/phonebackup/">https://prince93soni-eng.github.io/phonebackup/</a><br>
+  <strong>Support:</strong> <a href="mailto:prince93soni@gmail.com">prince93soni@gmail.com</a>
+</div>
+
+<h2>What Phone Backup does</h2>
+<h3>Apps</h3>
+<ul>
+  <li>Back up the installation files of your apps (including split APKs).</li>
+  <li>Search, select one or select all.</li>
+  <li>Reinstall them later in a few taps. You approve every install.</li>
+  <li>Data and settings inside other apps are not included (Android doesn't allow this without root). Some apps check that they were installed from Google Play; reinstall those from Play.</li>
+</ul>
+<h3>Contacts</h3>
+<ul>
+  <li>Save all your contacts to a standard <code>.vcf</code> file, in any folder or cloud drive you choose.</li>
+  <li>Restore by opening the file in your Contacts app.</li>
+</ul>
+<h3>Messages (SMS)</h3>
+<ul>
+  <li>Back up your inbox and sent text messages.</li>
+  <li>Restore them at any time; messages already on the phone are skipped.</li>
+  <li>Android requires a backup app to be the default SMS app while it restores. Phone Backup asks you to switch back as soon as the restore is finished.</li>
+</ul>
+<p>Phone Backup is available in English, Hindi, Portuguese, Indonesian, Spanish, Russian, Turkish, Vietnamese, German, French and Japanese.</p>
+
+<h2>Google account data</h2>
+<p>Phone Backup has <strong>no sign-in</strong> and does not use Google sign-in or any Google account data.</p>
+
+<h2>Android permissions</h2>
+<table>
+  <tr><th>Permission</th><th>When it's used</th><th>Why</th></tr>
+  <tr><td>Contacts (<code>READ_CONTACTS</code>)</td><td>Only when you tap <em>Backup Contacts</em></td>
+      <td>Reads your contacts and writes them to a <code>.vcf</code> file at the location you choose.</td></tr>
+  <tr><td>SMS (<code>READ_SMS</code>, <code>RECEIVE_SMS</code>) and the default SMS app role</td><td>Reading: only when you tap <em>Backup Messages</em>. Default SMS app: only during a restore, after you agree</td>
+      <td>Reads your messages to back them up into the app's private storage. Android only lets the default SMS app write messages back, so Phone Backup asks to be the default SMS app for the restore. While it is the default, it saves any SMS you receive into your phone's normal message store, then asks you to switch back.</td></tr>
+  <tr><td>Install apps (<code>REQUEST_INSTALL_PACKAGES</code>)</td><td>Only when you restore an app</td>
+      <td>To reinstall the apps you backed up. Android asks you to confirm every install.</td></tr>
+  <tr><td>Installed apps list</td><td>When you open the Apps screen</td>
+      <td>Shows the apps you can open from your home screen, so you can pick which ones to back up. No special permission is needed.</td></tr>
+  <tr><td>Internet (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Only if the app crashes</td>
+      <td>To send a crash report (see below). Your contacts, messages and app files are never uploaded.</td></tr>
+</table>
+<p>Phone Backup does <strong>not</strong> use location, camera, microphone, calendar, "draw over other apps" or the advertising ID.</p>
+
+<h2>Your data</h2>
+<ul>
+  <li><strong>Stored on your phone only:</strong> app backups (APKs and icons) and the message backup, in the app's private storage. The contacts <code>.vcf</code> file goes where you choose to save it.</li>
+  <li><strong>Never uploaded, sold or shared:</strong> your contacts, messages, installed app list and app files. No account, no ads, no analytics. The developer can't see your data.</li>
+  <li><strong>Crash reports:</strong> if the app crashes, Firebase Crashlytics (Google) sends the developer a crash report with technical details only: the error, app version, device model, Android version and a random installation ID. It contains no contacts, messages or files. See <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
+  <li><strong>Delete data:</strong> delete backups in the app's Settings, or uninstall the app. <code>.vcf</code> files you saved elsewhere stay where you saved them.</li>
+</ul>
+
+<h2>Privacy policy and contact</h2>
+<p>Read the full privacy policy: <a href="https://prince93soni-eng.github.io/phonebackup/">https://prince93soni-eng.github.io/phonebackup/</a></p>
+<p>Questions or support: <a href="mailto:prince93soni@gmail.com">prince93soni@gmail.com</a></p>
+<p>Phone Backup is not directed at children under 13.</p>
+
+<footer>Phone Backup is made by Prince Soni. Android and Firebase are trademarks of Google LLC.
+<br><a href="https://prince93soni-eng.github.io/">All apps</a> · <a href="https://prince93soni-eng.github.io/phonebackup/">Privacy policy</a> · <a href="mailto:prince93soni@gmail.com">Contact</a></footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen Time Guard – daily screen time limit for Android, by Prince Soni</title>
+<meta name="description" content="Screen Time Guard: set a daily screen time limit, get an alert when you reach it, and see a simple eye-care report. Everything stays on your phone.">
+<link rel="icon" href="icon.png">
+<style>
+  body { font-family: -apple-system, Roboto, "Segoe UI", sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #212121; }
+  nav { font-size: .9rem; margin-bottom: 1.2rem; }
+  header { display: flex; gap: 1rem; align-items: center; }
+  header img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+  h1 { font-size: 1.9rem; margin: 0; } h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #e0e0e0; padding-bottom: .25rem; }
+  h3 { font-size: 1.02rem; margin: 1.2rem 0 .3rem; }
+  .tagline { margin: .2rem 0; font-size: 1.05rem; } .meta { margin: 0; color: #555; font-size: .9rem; }
+  .box { background: #f3f7fd; border-left: 4px solid #1a73e8; padding: .7rem 1rem; margin: 1.2rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .93rem; }
+  th, td { text-align: left; vertical-align: top; border-bottom: 1px solid #e6e6e6; padding: .45rem .5rem; } th { background: #fafafa; }
+  code { font-size: .85em; word-break: break-all; }
+  footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; font-size: .9rem; color: #555; }
+</style>
+</head>
+<body>
+<nav><a href="https://prince93soni-eng.github.io/">All apps by Prince Soni</a> · <a href="https://prince93soni-eng.github.io/screentimeguard/">Screen Time Guard privacy policy</a></nav>
+
+<header>
+  <img src="icon.png" alt="Screen Time Guard app icon">
+  <div>
+    <h1>Screen Time Guard</h1>
+    <p class="tagline">Set a daily screen time limit, get an alert when you reach it, and rest your eyes.</p>
+    <p class="meta">Android app by Prince Soni · package <code>soni.prince.screentimeguard</code> · free, no ads</p>
+  </div>
+</header>
+
+<div class="box">
+  <strong>Privacy policy:</strong> <a href="https://prince93soni-eng.github.io/screentimeguard/">https://prince93soni-eng.github.io/screentimeguard/</a><br>
+  <strong>Support:</strong> <a href="mailto:prince93soni@gmail.com">prince93soni@gmail.com</a>
+</div>
+
+<h2>What Screen Time Guard does</h2>
+<ul>
+  <li>Set a daily screen time limit: 1 hour, 2 hours, 3 hours or your own.</li>
+  <li>Get a "Daily limit reached" notification, even when the app is closed.</li>
+  <li>See your screen time for the last 7 days.</li>
+  <li>See how many times a day you put your phone down.</li>
+</ul>
+<h3>Eye care report</h3>
+<ul>
+  <li>A daily report on how today went for your eyes: the longest stretch without a break, stretches over 20 minutes, and late-night use.</li>
+  <li>Simple tips, like the 20-20-20 rule: every 20 minutes, look 20 feet away for 20 seconds.</li>
+  <li>An optional reminder at 21:30 to look at your report.</li>
+  <li>General guidance, not medical advice.</li>
+</ul>
+<p>Screen Time Guard is available in English, Hindi, Portuguese, Indonesian, Spanish, Russian, Turkish, Vietnamese, German, French and Japanese.</p>
+
+<h2>Google account data</h2>
+<p>Screen Time Guard has <strong>no sign-in</strong> and does not use Google sign-in or any Google account data.</p>
+
+<h2>Android permissions</h2>
+<table>
+  <tr><th>Permission</th><th>When it's used</th><th>Why</th></tr>
+  <tr><td>Usage access (<code>PACKAGE_USAGE_STATS</code>)</td><td>Only after you turn it on in Android Settings; the app explains why on first launch</td>
+      <td>Reads when your screen was turned on and off, to calculate your daily screen time, count how often you put the phone down, and tell you when you reach your limit. It doesn't read which apps you use, your messages or any content.</td></tr>
+  <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>The app asks you first</td>
+      <td>The "Daily limit reached" alert and the optional eye-care reminder. They are created on the phone; no push server is used.</td></tr>
+  <tr><td>Run at start-up and background work (<code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td><td>Automatic</td>
+      <td>Added by the app's libraries, so the limit check and reminders keep working after a restart and when the app is closed.</td></tr>
+  <tr><td>Internet (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Not used to send your data</td>
+      <td>Included by the app framework. Screen Time Guard uploads nothing.</td></tr>
+  <tr><td>Other permissions the app's libraries add automatically: <code>VIBRATE</code>, app-icon badge permissions, <code>com.google.android.c2dm.permission.RECEIVE</code>, Play install referrer</td><td>Automatic</td>
+      <td>Notification vibration and the badge on the app icon. The app doesn't use push messages or the install referrer. None of these give access to your personal data.</td></tr>
+</table>
+<p>Screen Time Guard does <strong>not</strong> use location, contacts, camera, microphone, photos or files, SMS, calendar, "draw over other apps" or the advertising ID.</p>
+
+<h2>Your data</h2>
+<ul>
+  <li><strong>Stored on your phone only:</strong> your daily limit and up to 7 days of screen time totals, in the app's private storage. The eye-care report is worked out on the phone from the same screen on/off times.</li>
+  <li><strong>Nothing leaves your phone.</strong> No account, no server, no ads, no analytics, no tracking. The developer can't see any of it.</li>
+  <li><strong>Delete everything:</strong> uninstall the app. You can also turn off Usage access in Android Settings at any time.</li>
+</ul>
+
+<h2>Privacy policy and contact</h2>
+<p>Read the full privacy policy: <a href="https://prince93soni-eng.github.io/screentimeguard/">https://prince93soni-eng.github.io/screentimeguard/</a></p>
+<p>Questions or support: <a href="mailto:prince93soni@gmail.com">prince93soni@gmail.com</a></p>
+<p>Screen Time Guard is not directed at children under 13.</p>
+
+<footer>Screen Time Guard is made by Prince Soni. Android is a trademark of Google LLC.
+<br><a href="https://prince93soni-eng.github.io/">All apps</a> · <a href="https://prince93soni-eng.github.io/screentimeguard/">Privacy policy</a> · <a href="mailto:prince93soni@gmail.com">Contact</a></footer>
+</body>
+</html>

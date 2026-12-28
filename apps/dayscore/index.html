@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DayScore – daily time tracker for Android, by Prince Soni</title>
+<meta name="description" content="DayScore: plan your week once, tap what you're doing, and get a score out of 10 each night. Optional backup to your own Google Drive.">
+<link rel="icon" href="icon.png">
+<style>
+  body { font-family: -apple-system, Roboto, "Segoe UI", sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #212121; }
+  nav { font-size: .9rem; margin-bottom: 1.2rem; }
+  header { display: flex; gap: 1rem; align-items: center; }
+  header img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+  h1 { font-size: 1.9rem; margin: 0; } h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #e0e0e0; padding-bottom: .25rem; }
+  h3 { font-size: 1.02rem; margin: 1.2rem 0 .3rem; }
+  .tagline { margin: .2rem 0; font-size: 1.05rem; } .meta { margin: 0; color: #555; font-size: .9rem; }
+  .box { background: #f3f7fd; border-left: 4px solid #1a73e8; padding: .7rem 1rem; margin: 1.2rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .93rem; }
+  th, td { text-align: left; vertical-align: top; border-bottom: 1px solid #e6e6e6; padding: .45rem .5rem; } th { background: #fafafa; }
+  code { font-size: .85em; word-break: break-all; }
+  footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; font-size: .9rem; color: #555; }
+</style>
+</head>
+<body>
+<nav><a href="https://prince93soni-eng.github.io/">All apps by Prince Soni</a> · <a href="https://prince93soni-eng.github.io/dayscore/">DayScore privacy policy</a></nav>
+
+<header>
+  <img src="icon.png" alt="DayScore app icon">
+  <div>
+    <h1>DayScore</h1>
+    <p class="tagline">Plan your week once, tap what you're doing, and get a score out of 10 each night.</p>
+    <p class="meta">Android app by Prince Soni · package <code>soni.prince.dayscore</code> · free, no ads</p>
+  </div>
+</header>
+
+<div class="box">
+  <strong>Privacy policy:</strong> <a href="https://prince93soni-eng.github.io/dayscore/">https://prince93soni-eng.github.io/dayscore/</a><br>
+  <strong>Support:</strong> <a href="mailto:prince93soni@gmail.com">prince93soni@gmail.com</a>
+</div>
+
+<h2>What DayScore does</h2>
+<p>DayScore helps you see how much of each day went the way you planned. You plan your week once, tap what you're doing
+during the day, and every night DayScore gives the day a score out of 10.</p>
+
+<h3>Plan once</h3>
+<ul>
+  <li>Set up your week: sleep, office, exercise, travel, personal work or anything else.</li>
+  <li>Optionally import fixed events, such as office hours or classes, from the calendar on your phone.</li>
+  <li>A day can't be planned for more than 24 hours, so the plan always stays realistic.</li>
+</ul>
+
+<h3>One tap to track</h3>
+<ul>
+  <li>Tap what you're doing now. Tapping something else switches the timer.</li>
+  <li>One big round button on every screen starts, switches or stops tracking.</li>
+  <li>Forgot to tap? Back-date a start, or fix any entry on today's timeline.</li>
+  <li>When you stop, untracked time counts as off-plan time automatically.</li>
+  <li>The running timer stays in your notification bar, even after the phone restarts.</li>
+</ul>
+
+<h3>A score every night</h3>
+<ul>
+  <li>A score out of 10 for how well your day matched your plan.</li>
+  <li>Levels: Pass, Good, Excellent, Outstanding, and a Perfectionist medal for a 10.</li>
+  <li>A history of every day's score.</li>
+  <li>An evening reminder to see your score, and an optional reminder when you're not tracking anything.</li>
+</ul>
+
+<h3>Skill planner</h3>
+<ul>
+  <li>Learning something? Spread its hours over the days you have.</li>
+  <li>DayScore warns you when a day, week or month gets too full.</li>
+</ul>
+
+<p>DayScore is available in English, Hindi, Portuguese, Indonesian, Spanish, Russian, Turkish, Vietnamese, German, French and Japanese.</p>
+
+<h2>Google sign-in and Google Drive backup (optional)</h2>
+<p><strong>Signing in with Google is optional. Every DayScore feature works without it.</strong> Its only purpose is to back up
+your DayScore data to <em>your own</em> Google Drive and restore it, for example on a new phone. You sign in from
+DayScore → Settings → Sign in with Google.</p>
+
+<h3>What DayScore asks Google for, and why</h3>
+<table>
+  <tr><th>Google data</th><th>Google scope</th><th>Why DayScore needs it</th></tr>
+  <tr><td>Your Google account's email address</td><td><code>openid</code>, <code>https://www.googleapis.com/auth/userinfo.email</code></td>
+      <td>To show in Settings which Google account your backup is saved to.</td></tr>
+  <tr><td>Your name and profile picture</td><td><code>https://www.googleapis.com/auth/userinfo.profile</code></td>
+      <td>Google includes these with every Google sign-in. DayScore doesn't use or upload them.</td></tr>
+  <tr><td>DayScore's own hidden app folder in your Google Drive</td><td><code>https://www.googleapis.com/auth/drive.appdata</code></td>
+      <td>To save and read one backup file, <code>dayscore-backup.json</code>. DayScore can't see, open or change any other file in your Drive.</td></tr>
+</table>
+<p>DayScore asks for nothing else from your Google account: no Gmail, contacts, Google Calendar, photos or other Drive files.</p>
+
+<h3>How DayScore uses this data</h3>
+<ul>
+  <li>The backup file holds your DayScore data: activities, weekly plan, skill plans, time entries, daily scores and settings.</li>
+  <li>DayScore backs up once a day (when Android allows it) and when you tap <em>Back up now</em>. It restores only when you choose <em>Restore</em>.</li>
+  <li>The file goes straight from your phone to your own Google Drive over an encrypted (HTTPS) connection. The developer has no server and never receives your data or your Google account data.</li>
+  <li>Google data is used only to back up and restore your DayScore data. It is never sold, never used for advertising, never shared with or transferred to anyone, and never read by people.</li>
+</ul>
+<p class="box">DayScore's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h3>How to stop it or delete it</h3>
+<ul>
+  <li><strong>Sign out:</strong> DayScore → Settings → Sign out. Backups stop.</li>
+  <li><strong>Remove DayScore's access to your Google account:</strong> <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> → DayScore → remove access.</li>
+  <li><strong>Delete the backup:</strong> Google Drive on the web → Settings → Manage apps → DayScore → Options → Delete hidden app data.</li>
+</ul>
+
+<h2>Android permissions</h2>
+<table>
+  <tr><th>Permission</th><th>When it's used</th><th>Why</th></tr>
+  <tr><td>Calendar (<code>READ_CALENDAR</code>; Android shows reading and writing as one "Calendar" permission, so <code>WRITE_CALENDAR</code> is also listed)</td>
+      <td>Only when you tap <em>Import from my calendar</em></td>
+      <td>Reads the title, start and end time of the coming weeks' events, on the phone, to suggest your weekly plan. DayScore never adds, changes or deletes calendar events, and never uploads them.</td></tr>
+  <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>DayScore asks you first</td>
+      <td>The running-timer notification, the evening score reminder and the optional not-tracking reminder. They are created on the phone; no push server is used.</td></tr>
+  <tr><td>Run at start-up (<code>RECEIVE_BOOT_COMPLETED</code>)</td><td>After the phone restarts</td>
+      <td>Puts the running-timer notification back and keeps reminders scheduled.</td></tr>
+  <tr><td>Internet (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Only when you use Google sign-in and backup</td>
+      <td>To sign in with Google and talk to Google Drive. Nothing else is sent anywhere.</td></tr>
+  <tr><td>Background work (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td><td>Automatic</td>
+      <td>Added by Android's background-task library, so the nightly scoring and daily backup can finish.</td></tr>
+  <tr><td>Other permissions the app's libraries add automatically: <code>VIBRATE</code>, app-icon badge permissions, <code>com.google.android.c2dm.permission.RECEIVE</code>, Play install referrer</td><td>Automatic</td>
+      <td>Notification vibration and the badge on the app icon. DayScore doesn't use push messages or the install referrer. None of these give access to your personal data.</td></tr>
+</table>
+<p>DayScore does <strong>not</strong> use location, contacts, camera, microphone, photos or files, SMS, "draw over other apps" or the advertising ID.</p>
+
+<h2>Your data</h2>
+<ul>
+  <li><strong>Stored on your phone only:</strong> your activities, weekly plan, skill plans, time entries, daily scores and settings, in DayScore's private storage. Start and stop times of past days are deleted once the day is scored; only the score and one total per activity are kept.</li>
+  <li><strong>Leaves your phone only</strong> for the optional backup, and only to your own Google Drive.</li>
+  <li>No DayScore account, no ads, no analytics, no tracking. The developer can't see your data.</li>
+  <li><strong>Delete everything:</strong> uninstall DayScore to delete all data on the phone, and delete the Drive backup as described above.</li>
+  <li>On Google Play's Data safety form, DayScore lists <em>Email address</em> and <em>Other user-generated content</em>, both optional, both only for the Drive backup, not shared, encrypted in transit, and deletable by you.</li>
+</ul>
+
+<h2>Privacy policy and contact</h2>
+<p>Read the full privacy policy: <a href="https://prince93soni-eng.github.io/dayscore/">https://prince93soni-eng.github.io/dayscore/</a></p>
+<p>Questions or support: <a href="mailto:prince93soni@gmail.com">prince93soni@gmail.com</a></p>
+<p>DayScore is not directed at children under 13.</p>
+
+<footer>DayScore is made by Prince Soni. Google, Google Drive and Android are trademarks of Google LLC.
+<br><a href="https://prince93soni-eng.github.io/">All apps</a> · <a href="https://prince93soni-eng.github.io/dayscore/">Privacy policy</a> · <a href="mailto:prince93soni@gmail.com">Contact</a></footer>
+</body>
+</html>
